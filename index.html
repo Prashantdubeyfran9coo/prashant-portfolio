@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Prashant Dubey | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        /* PROJECT GRID */
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            padding-bottom: 80px;
+        }
+
+        /* 3D CARD */
+
+        .card {
+            height: 260px;
+            perspective: 1000px;
+        }
+
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.9s;
+            transform-style: preserve-3d;
+        }
+
+        .card:hover .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .card-front,
+        .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+            padding: 25px;
+            backface-visibility: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        /* FRONT SIDE */
+
+        .card-front {
+            background: linear-gradient(145deg, #1e3c72, #2a5298);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* BACK SIDE */
+
+        .card-back {
+            background: white;
+            color: black;
+            transform: rotateY(180deg);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .card-back p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        /* BUTTON */
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1e3c72;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.8;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Prashant Dubey</h1>
+
+        <p>Machine Learning • Deep Learning • Flutter Developer</p>
+
+    </header>
+
+    <div class="container">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    Sorting Algorithm Analysis
+                </div>
+
+                <div class="card-back">
+
+                    <p>
+                        Comparison of multiple sorting algorithms with performance
+                        analysis and visualization.
+                    </p>
+
+                    <a class="btn" href="https://github.com/Prashantdubeyfran9coo/sorting-algorithm-analysis"
+                        target="_blank">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    PCA & SVD Dimensionality Reduction
+                </div>
+
+                <div class="card-back">
+
+                    <p>
+                        Implemented dimensionality reduction techniques
+                        to analyze high dimensional datasets.
+                    </p>
+
+                    <a class="btn" href="https://github.com/Prashantdubeyfran9coo/pca-svd-dimensionality-reduction"
+                        target="_blank">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    Fuzzy Logic & FCM Clustering
+                </div>
+
+                <div class="card-back">
+
+                    <p>
+                        Implemented Mamdani fuzzy controller and
+                        Fuzzy C-Means clustering from scratch.
+                    </p>
+
+                    <a class="btn" href="https://github.com/Prashantdubeyfran9coo/fuzzy-logic-fis-fcm-clustering"
+                        target="_blank">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    Neural Network From Scratch
+                </div>
+
+                <div class="card-back">
+
+                    <p>
+                        Built a multilayer perceptron for classification
+                        using backpropagation and gradient descent.
+                    </p>
+
+                    <a class="btn" href="https://github.com/Prashantdubeyfran9coo/mlp-from-scratch-neural-network"
+                        target="_blank">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 5 -->
+
+        <div class="card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+                    Flutter Project
+                </div>
+
+                <div class="card-back">
+
+                    <p>
+                        Dashboard based Report Generation App with dynamic PDF creation and email functionality,
+                    </p>
+
+                    <a class="btn" href="https://github.com/Prashantdubeyfran9coo/ReportGenerationApp" target="_blank">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <footer>
+
+        © 2026 Prashant Dubey
+
+    </footer>
+
+</body>
+
+</html>
